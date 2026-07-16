@@ -6,6 +6,6 @@ import react from "@vitejs/plugin-react";
 // If deploying to a custom domain or a <username>.github.io *user* site
 // (repo literally named <username>.github.io), keep base as '/'.
 export default defineConfig({
-  base: "/portfolio/",
+  base: "/Portfolio/",
   plugins: [react()],
 });
