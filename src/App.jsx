@@ -191,8 +191,7 @@ const FAQ_KB = [
     id: "education",
     keywords: ["education", "degree", "college", "university", "griet", "btech", "diploma", "school"],
     answer:
-      "Bachelor of Technology (B.Tech.) in Information Technology
-Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad, Telangana, Hyderabad (2023–2026). Before that, a Diploma in Computer Science Engineering, entered via merit, and schooling at Sri Aurobindo High School.",
+      "Bachelor of Technology (B.Tech.) in Information Technology Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad, Telangana, Hyderabad (2023–2026). Before that, a Diploma in Computer Science Engineering, entered via merit, and schooling at Sri Aurobindo High School.",
   },
   {
     id: "achievements",
