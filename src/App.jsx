@@ -191,13 +191,14 @@ const FAQ_KB = [
     id: "education",
     keywords: ["education", "degree", "college", "university", "griet", "btech", "diploma", "school"],
     answer:
-      "B.Tech in Information Technology at GRIET, Hyderabad (2023–2026). Before that, a Diploma in Computer Science Engineering, entered via merit, and schooling at Sri Aurobindo High School.",
+      "Bachelor of Technology (B.Tech.) in Information Technology
+Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad, Telangana, Hyderabad (2023–2026). Before that, a Diploma in Computer Science Engineering, entered via merit, and schooling at Sri Aurobindo High School.",
   },
   {
     id: "achievements",
     keywords: ["achievement", "award", "rank", "cgpa", "ecet", "topper", "quiz", "academic"],
     answer:
-      "A perfect 10.0 CGPA in Secondary School, an All India Rank of 241 in TS ECET, and a win at the BYJU'S School Topper Quiz Competition. He also moved from Diploma to B.Tech through a competitive entrance exam.",
+      "A perfect 10.0 CGPA in Secondary School, Secured Rank 241 in Telangana State Engineering Common Entrance Test, and a win at the BYJU'S School Topper Quiz Competition. He also moved from Diploma to B.Tech through a competitive entrance exam.",
   },
   {
     id: "certifications",
