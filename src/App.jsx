@@ -151,97 +151,204 @@ const CERTS = [
 /* ---------------- recruiter FAQ knowledge base ---------------- */
 /* Keyword-matched Q&A — runs entirely in the browser, no API/model call. */
 const FAQ_KB = [
-  {
-    id: "intro",
-    keywords: ["who are you", "introduce", "about you", "tell me about yourself", "background"],
-    answer:
-      "I'm Moinuddin Mohammad, a software engineer with a strong foundation in Java, backend development, Data Structures & Algorithms, distributed systems, and Generative AI. I focus on building scalable, secure, intelligent software — and I actively explore emerging tech like LLMs, cloud computing, and cybersecurity.",
-  },
-  {
-    id: "objective",
-    keywords: ["career objective", "goal", "objective", "long term", "vision", "mission", "aspire", "future plans"],
-    answer:
-      "My objective is to build scalable, intelligent, and secure software products that positively impact millions of users, while continuously advancing my expertise in Software Engineering, AI, Distributed Systems, and Cloud Computing. Long-term, I want to become a world-class engineer specializing in AI-driven software systems, and contribute to open-source along the way.",
-  },
-  {
-    id: "skills",
-    keywords: ["skills", "tech stack", "technologies", "languages", "stack", "tools", "spring", "database"],
-    answer:
-      "Languages: Java, Python, C++, SQL. Core CS: DSA, OOP, OS, DBMS, Computer Networks, System Design. Backend: Spring Boot, REST APIs, JWT Auth, Microservices, Distributed Systems. Frontend: React.js, HTML5, CSS3. Databases: MySQL, Firebase. Security: secure coding, vulnerability detection. AI: prompt engineering, LLM API integration, AI chatbot development, generative AI applications.",
-  },
-  {
-    id: "experience",
-    keywords: ["experience", "work", "internship", "infosys", "job history", "agile"],
-    answer:
-      "Currently a Software Engineering Intern at Infosys Springboard (2026, hybrid) — applied secure development principles, performed vulnerability analysis on web applications, and delivered production-ready modules within an Agile team. Also President of the X-Kernel Coding Club at GRIET since 2023.",
-  },
-  {
-    id: "leadership",
-    keywords: ["leadership", "mentor", "hackathon", "workshop", "club", "x-kernel", "coding club"],
-    answer:
-      "President of the X-Kernel Coding Club at GRIET since 2023 — organized technical workshops, coding competitions, and hackathons; mentored junior students; and coordinated with faculty and student teams. Events under his leadership have involved 100+ participants.",
-  },
-  {
-    id: "projects",
-    keywords: ["projects", "travely", "learning app", "edtech", "chatbot", "built"],
-    answer:
-      "Three main projects: (1) Travely — a scalable MERN/microservices tour-booking platform with JWT auth. (2) Learning App — a real-time EdTech platform with Firebase and Razorpay payments. (3) AI Chatbot System — an LLM-backed chatbot using structured prompt engineering. Check the Projects section above for code links.",
-  },
-  {
-    id: "education",
-    keywords: ["education", "degree", "college", "university", "griet", "btech", "diploma", "school"],
-    answer:
-      "Bachelor of Technology (B.Tech.) in Information Technology Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad, Telangana, Hyderabad (2023–2026). Before that, a Diploma in Computer Science Engineering, entered via merit, and schooling at Sri Aurobindo High School.",
-  },
-  {
-    id: "achievements",
-    keywords: ["achievement", "award", "rank", "cgpa", "ecet", "topper", "quiz", "academic"],
-    answer:
-      "A perfect 10.0 CGPA in Secondary School, Secured Rank 241 in Telangana State Engineering Common Entrance Test, and a win at the BYJU'S School Topper Quiz Competition. He also moved from Diploma to B.Tech through a competitive entrance exam.",
-  },
-  {
-    id: "certifications",
-    keywords: ["certification", "certificate", "cisco", "course", "aws", "azure"],
-    answer:
-      "A broad certification portfolio spanning WebScanPro / Web App Security Testing, AWS Cloud Practitioner Essentials, AI-900 Microsoft Azure AI Fundamentals, Generative AI & Prompt Engineering, and several Infosys Springboard courses covering AI, Data Science, Deep Learning, NLP, Computer Vision, and RPA. Full list with clickable certificates is in the Certifications section above.",
-  },
-  {
-    id: "strengths",
-    keywords: ["strength", "why hire", "why should we", "value", "best at", "qualities", "personality", "soft skills"],
-    answer:
-      "Strong problem-solving and analytical skills, a solid grasp of software architecture, and real experience designing scalable backend systems. Known for clear communication, steady leadership (running a 100+ member coding club), fast learning of new tech, and staying calm and collaborative in fast-paced environments.",
-  },
-  {
-    id: "interests",
-    keywords: ["interest", "hobby", "passionate about", "curious"],
-    answer:
-      "Genuinely interested in AI, backend/distributed systems, cybersecurity, cloud computing, open-source software, competitive programming, and system design — the kind of interests that show up directly in his project choices.",
-  },
-  {
-    id: "availability",
-    keywords: ["available", "notice period", "start date", "when can you start", "relocate", "remote", "location", "hyderabad"],
-    answer:
-      "Open to full-time SDE roles, based in Hyderabad, India — open to relocation and remote work depending on the role. For exact availability and notice period, the fastest path is to email directly (link in the Contact section).",
-  },
-  {
-    id: "contact",
-    keywords: ["contact", "email", "phone", "reach", "linkedin", "resume", "cv"],
-    answer:
-      "Best reached by email at mohammadmoinuddin790@gmail.com, or via the LinkedIn/GitHub/LeetCode links at the top and bottom of this page. The résumé button in the nav bar downloads a PDF copy directly.",
-  },
-  {
-    id: "dsa",
-    keywords: ["dsa", "leetcode", "algorithm", "data structure", "problem solving", "coding"],
-    answer:
-      "250+ DSA problems solved, with an active LeetCode profile linked in the Contact section — happy to walk through problem-solving approach in an interview.",
-  },
-  {
-    id: "portfolio-meta",
-    keywords: ["this portfolio", "this site", "how did you build", "who built this", "this website"],
-    answer:
-      "This portfolio is itself a project — built with React and Vite, with a voice-enabled AI assistant, a Cloudflare Worker backend to keep API keys off the client, live GitHub/LeetCode data fetching, and a hand-built animation system, all shipped to production.",
-  },
-];
+ {
+  id: "why-company",
+  keywords: ["why this company", "why do you want to join", "why our company", "why should we hire you"],
+  answer:
+    "I'm excited to join an organization that values innovation, engineering excellence, and continuous learning. I enjoy solving challenging technical problems, collaborating with talented engineers, and building scalable software that creates real business impact.",
+},
+{
+  id: "why-role",
+  keywords: ["why software engineer", "why backend", "why sde", "why engineering"],
+  answer:
+    "Software engineering allows me to combine problem-solving, creativity, and technology to build products that improve people's lives. Backend development particularly interests me because it involves designing scalable architectures, APIs, databases, and distributed systems.",
+},
+{
+  id: "weakness",
+  keywords: ["weakness", "biggest weakness", "your weakness"],
+  answer:
+    "Earlier, I spent too much time perfecting every implementation before sharing it. I've improved by embracing iterative development, seeking feedback earlier, and prioritizing delivering value quickly while maintaining code quality.",
+},
+{
+  id: "strength",
+  keywords: ["strength", "greatest strength", "best quality"],
+  answer:
+    "My biggest strengths are analytical thinking, problem-solving, adaptability, and continuous learning. I enjoy understanding complex systems, learning new technologies quickly, and collaborating effectively with teams.",
+},
+{
+  id: "future",
+  keywords: ["five years", "future", "career plan", "career growth", "where do you see yourself"],
+  answer:
+    "Within five years, I aim to become a highly skilled Software Engineer specializing in distributed systems, cloud computing, and AI-powered applications while mentoring junior engineers and contributing to open-source projects.",
+},
+{
+  id: "teamwork",
+  keywords: ["teamwork", "team player", "collaboration", "worked in team"],
+  answer:
+    "I enjoy collaborating with cross-functional teams, participating in code reviews, sharing knowledge, and ensuring clear communication. My experience leading the X-Kernel Coding Club strengthened my teamwork and coordination skills.",
+},
+{
+  id: "leadership-story",
+  keywords: ["leadership example", "leadership experience", "led a team"],
+  answer:
+    "As President of the X-Kernel Coding Club, I organized workshops, coding competitions, and hackathons involving over 100 students. I coordinated with faculty, delegated responsibilities, mentored junior members, and ensured successful event execution.",
+},
+{
+  id: "challenge",
+  keywords: ["challenge", "difficult project", "problem you solved"],
+  answer:
+    "One challenge was integrating multiple backend components while maintaining security and scalability. I approached it by modularizing the architecture, testing each component independently, and continuously validating the overall system.",
+},
+{
+  id: "failure",
+  keywords: ["failure", "mistake", "learned from failure"],
+  answer:
+    "One lesson I learned was that overengineering a solution can delay delivery. Since then, I focus on building a simple, maintainable solution first and then iteratively improving it based on feedback.",
+},
+{
+  id: "motivation",
+  keywords: ["motivation", "what motivates you", "why technology"],
+  answer:
+    "I'm motivated by solving meaningful problems, continuously learning new technologies, and building software that positively impacts users. Seeing my solutions being used by others gives me great satisfaction.",
+},
+{
+  id: "java",
+  keywords: ["java", "core java"],
+  answer:
+    "Java is my primary programming language. I use it for object-oriented programming, backend development, multithreading, collections, exception handling, and building scalable enterprise applications using Spring Boot.",
+},
+{
+  id: "springboot",
+  keywords: ["spring boot", "springboot"],
+  answer:
+    "Spring Boot is my preferred backend framework for building REST APIs, implementing JWT authentication, integrating databases using JPA/Hibernate, and developing scalable microservices.",
+},
+{
+  id: "react",
+  keywords: ["react", "react js", "frontend"],
+  answer:
+    "I use React.js to build responsive, reusable, and interactive user interfaces using component-based architecture, React Hooks, and modern JavaScript.",
+},
+{
+  id: "microservices",
+  keywords: ["microservices", "distributed systems"],
+  answer:
+    "I understand microservices architecture, where applications are divided into independent services that communicate via APIs, making systems easier to scale, maintain, and deploy.",
+},
+{
+  id: "rest-api",
+  keywords: ["rest api", "api", "restful"],
+  answer:
+    "I build secure RESTful APIs following HTTP standards, proper status codes, authentication, validation, and clean architecture principles.",
+},
+{
+  id: "jwt",
+  keywords: ["jwt", "authentication", "authorization"],
+  answer:
+    "JWT (JSON Web Token) enables secure user authentication by allowing stateless communication between clients and servers through digitally signed tokens.",
+},
+{
+  id: "database",
+  keywords: ["mysql", "database", "sql", "dbms"],
+  answer:
+    "I work primarily with MySQL, designing normalized databases, writing optimized SQL queries, creating relationships, indexing tables, and ensuring efficient data retrieval.",
+},
+{
+  id: "system-design",
+  keywords: ["system design", "architecture"],
+  answer:
+    "I understand scalable system design concepts including load balancing, caching, database optimization, horizontal scaling, CAP theorem, distributed systems, and microservices architecture.",
+},
+{
+  id: "docker",
+  keywords: ["docker", "container"],
+  answer:
+    "Docker helps package applications and their dependencies into lightweight containers, ensuring consistent deployments across development, testing, and production environments.",
+},
+{
+  id: "aws",
+  keywords: ["aws", "amazon web services", "cloud"],
+  answer:
+    "I have foundational knowledge of AWS services including EC2, S3, IAM, and cloud deployment concepts through AWS Cloud Practitioner training.",
+},
+{
+  id: "ai",
+  keywords: ["artificial intelligence", "ai", "generative ai"],
+  answer:
+    "I'm passionate about Generative AI, prompt engineering, LLM integration, AI-powered applications, and building intelligent software that enhances user productivity.",
+},
+{
+  id: "llm",
+  keywords: ["llm", "large language model"],
+  answer:
+    "Large Language Models are AI systems trained on massive text datasets to understand and generate human-like language. I use them through APIs to build intelligent assistants and automation tools.",
+},
+{
+  id: "prompt-engineering",
+  keywords: ["prompt engineering", "prompt"],
+  answer:
+    "Prompt engineering is the practice of designing effective instructions that enable Large Language Models to produce accurate, relevant, and consistent outputs.",
+},
+{
+  id: "cybersecurity",
+  keywords: ["cybersecurity", "security", "web security"],
+  answer:
+    "I'm interested in application security, secure coding, vulnerability detection, OWASP Top 10, authentication, authorization, and protecting applications from common security threats.",
+},
+{
+  id: "travely-details",
+  keywords: ["travely project", "tour booking project"],
+  answer:
+    "Travely is a scalable tour booking platform built using the MERN stack with JWT authentication, REST APIs, and a microservices-inspired architecture. It supports secure user authentication, tour management, and online booking.",
+},
+{
+  id: "learning-app-details",
+  keywords: ["learning app", "edtech project"],
+  answer:
+    "The Learning App is an EdTech platform featuring Firebase authentication, real-time updates, Razorpay payment integration, responsive UI, and course management functionalities.",
+},
+{
+  id: "chatbot-details",
+  keywords: ["chatbot", "ai chatbot"],
+  answer:
+    "The AI Chatbot integrates Large Language Models using structured prompt engineering to answer questions intelligently, assist users, and provide contextual responses.",
+},
+{
+  id: "resume",
+  keywords: ["resume", "walk me through your resume", "introduce yourself"],
+  answer:
+    "I'm Moinuddin Mohammad, a Software Engineer passionate about backend development, AI, distributed systems, and cloud computing. I graduated from GRIET with a B.Tech in Information Technology, have leadership experience as President of the X-Kernel Coding Club, completed a Software Engineering Internship, built multiple full-stack and AI projects, solved over 250 DSA problems, and continuously expand my expertise through certifications and hands-on development.",
+},
+{
+  id: "hobbies",
+  keywords: ["hobbies", "interests", "free time"],
+  answer:
+    "I enjoy solving coding problems, exploring AI technologies, contributing to personal software projects, reading about system design, participating in hackathons, and learning emerging technologies.",
+},
+{
+  id: "open-source",
+  keywords: ["open source", "github contribution"],
+  answer:
+    "I'm actively working toward contributing to open-source projects related to backend engineering, AI applications, and developer tools while continuously improving my GitHub portfolio.",
+},
+{
+  id: "relocation",
+  keywords: ["relocate", "relocation", "work location"],
+  answer:
+    "Yes, I'm open to relocation as well as remote and hybrid opportunities depending on the role and project requirements.",
+},
+{
+  id: "salary",
+  keywords: ["salary", "expected salary", "ctc expectation"],
+  answer:
+    "I'm looking for a compensation package that is competitive with industry standards and reflects my skills, responsibilities, and opportunities for growth. My primary focus is finding the right role where I can learn, contribute, and grow as a Software Engineer.",
+},
+{
+  id: "availability",
+  keywords: ["notice period", "availability", "when can you join"],
+  answer:
+    "I'm available to join based on the company's hiring timeline and can discuss the earliest possible joining date during the interview process.",
+}
 
 const FAQ_FALLBACK =
   "I don't have a canned answer for that one — this is a lightweight keyword-matched FAQ bot, not a live model. Try asking about skills, experience, projects, education, achievements, leadership, or availability, or just email Moinuddin directly using the Contact section below.";
