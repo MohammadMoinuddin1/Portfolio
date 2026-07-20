@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import {
-  SiCplusplus, SiPython, SiReact, SiHtml5, SiCss, SiMongodb, SiNodedotjs,
+  SiCplusplus, SiPython, SiReact, SiHtml5, SiCss3, SiMongodb, SiNodedotjs,
   SiExpress, SiFirebase, SiGit, SiGithub, SiJavascript, SiJsonwebtokens,
   SiRazorpay,
 } from "react-icons/si";
@@ -18,7 +18,7 @@ const TECH = [
   { label: "Express", Icon: SiExpress, color: "#E7E7E7", url: "https://expressjs.com/" },
   { label: "MongoDB", Icon: SiMongodb, color: "#47A248", url: "https://www.mongodb.com/" },
   { label: "HTML5", Icon: SiHtml5, color: "#E34F26", url: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
-  { label: "CSS3", Icon: SiCss, color: "#1572B6", url: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
+  { label: "CSS3", Icon: SiCss3, color: "#1572B6", url: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
   { label: "JWT", Icon: SiJsonwebtokens, color: "#E7E7E7", url: "https://jwt.io/" },
   { label: "Firebase", Icon: SiFirebase, color: "#FFCA28", url: "https://firebase.google.com/" },
   { label: "Razorpay", Icon: SiRazorpay, color: "#3395FF", url: "https://razorpay.com/" },
@@ -348,7 +348,8 @@ const FAQ_KB = [
   keywords: ["notice period", "availability", "when can you join"],
   answer:
     "I'm available to join based on the company's hiring timeline and can discuss the earliest possible joining date during the interview process.",
-}
+},
+];
 
 const FAQ_FALLBACK =
   "I don't have a canned answer for that one — this is a lightweight keyword-matched FAQ bot, not a live model. Try asking about skills, experience, projects, education, achievements, leadership, or availability, or just email Moinuddin directly using the Contact section below.";
@@ -1674,7 +1675,7 @@ function Testimonials() {
           {TESTIMONIALS.map((t, i) => (
             <Reveal delay={i * 80} key={t.name}>
               <div className="testimonial-card">
-                <p className="testimonial-quote">“{t.quote}”</p>
+                <p className="testimonial-quote">"{t.quote}"</p>
                 <p className="testimonial-name">{t.name}</p>
                 <p className="testimonial-role">{t.role}</p>
               </div>
